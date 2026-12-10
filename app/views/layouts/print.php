@@ -1,0 +1,1 @@
+<?php use Dasintranet\Framework\View; ?><!doctype html><html lang="<?= View::escape($lang) ?>"><meta charset="utf-8"><title><?= View::escape($title) ?></title><h1><?= View::escape($title) ?></h1><?= $content ?></html>

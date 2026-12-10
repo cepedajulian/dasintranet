@@ -1,0 +1,1 @@
+<?php use App\Services\Demo; use Dasintranet\Framework\View; ?><p><?= View::escape(match($code){403=>Demo::t('Acceso denegado','Access denied'),404=>Demo::t('Página no encontrada','Page not found'),default=>Demo::t('Error interno','Internal error')}) ?></p><a href="/">← <?= Demo::t('Inicio','Home') ?></a>

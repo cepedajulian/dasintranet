@@ -1,0 +1,2 @@
+<?php use Dasintranet\Framework\View; use App\Services\Demo; ?>
+<p><?= Demo::t('Renderizado PHP nativo, datos compartidos, layout y directorio modular.','Native PHP rendering, shared data, layout and module directory.') ?></p><article><?= $sample ?><p>View::escape(): <?= View::escape($escaped) ?></p><pre><?= View::escape("View::render('sample::message');\nView::extend('hello2', \$data, 'print');\nView::partial('partials.sidebar');") ?></pre></article><p><a href="/helloRender">render()</a> · <a href="/helloExtend">extend()</a> · <a href="/demo/print">Print layout</a></p>

@@ -1,0 +1,4 @@
+<?php use Dasintranet\Framework\View; use App\Services\Demo; ?>
+<!doctype html><html lang="<?= View::escape($lang) ?>"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title><?= View::escape($title ?? 'Dasintranet') ?> · Dasintranet</title><link rel="stylesheet" href="/css/app.css"><script src="/js/app.js" defer></script></head><body>
+<header><a class="brand" href="/">&lt;/&gt; Dasintranet <small><?= View::escape($frameworkVersion) ?></small></a><nav><a href="?lang=es" lang="es">ES</a> · <a href="?lang=en" lang="en">EN</a> · <a href="https://github.com/cepedajulian/framework">GitHub</a></nav></header>
+<div class="shell"><?= View::partial('partials.sidebar') ?><main><p class="eyebrow">Dasintranet / <?= View::escape($title ?? '') ?></p><h1><?= View::escape($title ?? '') ?></h1><?= $content ?><footer>Dasintranet Framework · Julián Cepeda · MIT</footer></main></div></body></html>

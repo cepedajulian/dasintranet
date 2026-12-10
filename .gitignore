@@ -1,6 +1,7 @@
-.gitignore
-docker-compose.yml
-Dockerfile
-composer.lock
-/docker
-/vendor
+/vendor/
+/framework/
+/.env
+/.env.local
+/.idea/
+.DS_Store
+/storage/

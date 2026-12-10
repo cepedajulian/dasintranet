@@ -1,0 +1,2 @@
+<?php use Dasintranet\Framework\View; use App\Services\Demo; ?><p><?= Demo::t('Formulario protegido por token CSRF.','Form protected by a CSRF token.') ?></p><form method="post"><input type="hidden" name="_token" value="<?= View::escape($csrf) ?>"><label><?= Demo::t('Mensaje','Message') ?><input name="message" required maxlength="200"></label><button><?= Demo::t('Enviar','Send') ?></button></form><?= View::partial('partials.result', compact('result')) ?><pre>Csrf::token();
+Csrf::validate(Request::post('_token'));</pre>

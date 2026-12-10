@@ -1,0 +1,6 @@
+.git
+vendor
+framework
+.env
+.env.local
+storage

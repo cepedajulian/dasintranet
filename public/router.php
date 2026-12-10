@@ -1,0 +1,7 @@
+<?php
+// Servidor de desarrollo de PHP: solo sirve archivos estáticos públicos conocidos.
+$path = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH);
+if (is_string($path) && preg_match('~^/(css|js)/[a-zA-Z0-9._-]+$~D', $path) && is_file(__DIR__ . $path)) {
+    return false;
+}
+require __DIR__ . '/index.php';

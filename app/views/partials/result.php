@@ -1,0 +1,1 @@
+<?php use Dasintranet\Framework\View; if (isset($result)): ?><pre><?= View::escape(json_encode($result, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_INVALID_UTF8_SUBSTITUTE)) ?></pre><?php endif ?>

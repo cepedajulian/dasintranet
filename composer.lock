@@ -1,0 +1,65 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "9b769c7f3b1431530b52462a172ee23c",
+    "packages": [
+        {
+            "name": "dasintranet/framework",
+            "version": "v2.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/cepedajulian/framework.git",
+                "reference": "9e43688cb7fde594f11b4faad3cbc3a0934c755e"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/cepedajulian/framework/zipball/9e43688cb7fde594f11b4faad3cbc3a0934c755e",
+                "reference": "9e43688cb7fde594f11b4faad3cbc3a0934c755e",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.4"
+            },
+            "suggest": {
+                "ext-curl": "Required for Api and ApiFree HTTP requests",
+                "ext-pdo": "Required when using Db",
+                "ext-pdo_mysql": "Required for the Db class when using MariaDB/MySQL"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Dasintranet\\Framework\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "Lightweight PHP framework for DasIntranet",
+            "keywords": [
+                "framework",
+                "php"
+            ],
+            "support": {
+                "issues": "https://github.com/cepedajulian/framework/issues",
+                "source": "https://github.com/cepedajulian/framework/tree/v2.0.0"
+            },
+            "time": "2026-12-10T13:13:24+00:00",
+            "published-time": "2026-12-10T16:24:57+00:00"
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": {},
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {
+        "php": "^8.4"
+    },
+    "platform-dev": {},
+    "plugin-api-version": "2.11.0"
+}

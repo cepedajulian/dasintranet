@@ -1,0 +1,14 @@
+name: Demo integration
+on: [push, pull_request]
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose up -d --build --wait --wait-timeout 240
+      - run: docker compose exec -T php php tests/smoke.php http://nginx
+      - run: docker compose exec -T php php tests/integration.php http://nginx
+      - if: always()
+        run: docker compose logs
+      - if: always()
+        run: docker compose down -v

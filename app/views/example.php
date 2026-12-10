@@ -1,0 +1,2 @@
+<?php use Dasintranet\Framework\View; use App\Services\Demo; ?>
+<p><?= View::escape($description) ?></p><article><h2><?= Demo::t('Código PHP','PHP code') ?></h2><pre><code><?= View::escape($source) ?></code></pre></article><article><h2><?= Demo::t('Resultado real','Actual result') ?></h2><pre><?= View::escape(json_encode($result, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_INVALID_UTF8_SUBSTITUTE)) ?></pre></article>
